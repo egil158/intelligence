@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Rethinking Intelligence: What if Intelligence is Just Pattern Matching?">
+  <meta name="keywords"
+    content="Intelligence, Human Cognition, Cognitive Science, Pattern Matching, LLM, Human Bias, Creativity">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rethinking Intelligence: What if Intelligence is Just Pattern Matching?</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+
+<body>
+
+  <!-- <nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div class="navbar-menu">
+    <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
+      <a class="navbar-item" href="https://keunhong.com">
+      <span class="icon">
+          <i class="fas fa-home"></i>
+      </span>
+      </a>
+
+      <div class="navbar-item has-dropdown is-hoverable">
+        <a class="navbar-link">
+          More Research
+        </a>
+        <div class="navbar-dropdown">
+          <a class="navbar-item" href="https://hypernerf.github.io">
+            HyperNeRF
+          </a>
+          <a class="navbar-item" href="https://nerfies.github.io">
+            Nerfies
+          </a>
+          <a class="navbar-item" href="https://latentfusion.github.io">
+            LatentFusion
+          </a>
+          <a class="navbar-item" href="https://photoshape.github.io">
+            PhotoShape
+          </a>
+        </div>
+      </div> 
+    </div> -->
+
+  </div>
+  </nav>
+
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-2 publication-title">Rethinking Intelligence: What if Intelligence is Just Pattern
+              Matching?</h1>
+
+            <!-- <h2 class="subtitle is-4 has-text-grey">
+              Survey Paper
+            </h2> -->
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a href="https://egil158.github.io/" target="_blank" rel="noopener noreferrer">Egil Diau</a>
+            </div>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block"><sup>1</sup>National Taiwan University</span>
+              <!-- <span class="author-block"><sup>2</sup>Google Research</span> -->
+            </div>
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <!-- PDF Link. -->
+                <span class="link-block">
+                  <a href="./static/pdf/Rethinking_Intelligence.pdf"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                    </span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://zenodo.org/records/16728566"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                    </span>
+                    <span>Zenodo</span>
+                  </a>
+                </span>
+                <!-- Video Link. -->
+                <!-- <span class="link-block">
+                <a href="https://www.youtube.com/watch?v=MrKrnHhk8IA"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-youtube"></i>
+                  </span>
+                  <span>Video</span>
+                </a>
+              </span> -->
+                <!-- Code Link. -->
+                <!-- <span class="link-block">
+                <a href="https://github.com/google/nerfies"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span> -->
+                <!-- Dataset Link. -->
+                <!-- <span class="link-block">
+                <a href="https://github.com/google/nerfies/releases/tag/0.1"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="far fa-images"></i>
+                  </span>
+                  <span>Data</span>
+                  </a> -->
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <!-- <video id="teaser" autoplay muted loop playsinline height="100%">
+        <source src="./static/videos/teaser.mp4"
+                type="video/mp4">
+      </video> -->
+        <img src="./static/images/intelligence.png" alt="Project teaser"
+          style="width: 400px; height: 400px; object-fit: cover; border-radius: 24px; display: block; margin: 0 auto 2rem;">
+        <h2 class="subtitle has-text-centered">
+          <span style="font-weight: 900; font-size: 1.1em; letter-spacing: 0.5px;">TL/DR:</span>
+          &nbsp; We propose a simple idea: most intelligent behavior is pattern matching—not symbolic logic, not
+          Bayesian inference. The evidence comes from two sides. First, intelligence is difficult to observe
+          directly—but its failures are not. These failures aren’t random—they follow clear, structured patterns of
+          misalignment. Second, intuition and creativity come from contextual cues triggering stored structure, not
+          explicit reasoning. We show that many core functions—language, reasoning, planning, and social inference—can
+          be explained as pattern matching.
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intelligence Project Page Visualization Cards -->
+  <section class="section">
+    <div class="container">
+      <h1 class="title has-text-centered">Failure Reveals the Structure of Intelligence</h1>
+      <div class="columns is-multiline is-centered">
+
+        <!-- Card 1: Causal Reasoning -->
+        <div class="column has-text-centered">
+          <img src="./static/images/causal.png" alt="Causal Reasoning"
+            style="width: 100%; max-width: 300px; border-radius: 12px; margin-bottom: 1rem;">
+          <p><strong>Causal Reasoning</strong><br>
+            Post Hoc Fallacy,
+            Illusory Causation
+          </p>
+        </div>
+
+        <!-- Card 2: Planning -->
+        <div class="column has-text-centered">
+          <img src="./static/images/planning.png" alt="Planning"
+            style="width: 100%; max-width: 300px; border-radius: 12px; margin-bottom: 1rem;">
+          <p><strong>Planning</strong><br>
+            Planning Fallacy,
+            Typicality Bias<br>
+          </p>
+        </div>
+
+        <!-- Card 3: Counterfactual Thinking -->
+        <div class="column has-text-centered">
+          <img src="./static/images/counterfactual.png" alt="Counterfactual Thinking"
+            style="width: 100%; max-width: 300px; border-radius: 12px; margin-bottom: 1rem;">
+          <p><strong>Counterfactual Thinking</strong><br>
+            Hindsight Bias,
+            Outcome Bias<br>
+          </p>
+        </div>
+
+        <!-- Card 4: Social Inference -->
+        <div class="column has-text-centered">
+          <img src="./static/images/social_inference.png" alt="Social Inference"
+            style="width: 100%; max-width: 300px; border-radius: 12px; margin-bottom: 1rem;">
+          <p><strong>Social Inference</strong><br>
+            Fundamental Attribution Error,
+            Stereotyping<br>
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Summary Block -->
+      <div class="content has-text-centered" style="margin-top: 3rem;">
+        <p>
+          Intelligence is hard to observe directly—but its failure modes are not. Across domains, we see systematic
+          biases emerge not from randomness, but from structured pattern matching gone wrong. By tracing these
+          consistent breakdowns, we can infer the underlying architecture of intelligence itself.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="section">
+    <div class="container is-max-desktop">
+
+      <!-- Abstract. -->
+      <!-- <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Why Social Cognition Need Rethinking</h2>
+          <div class="content has-text-justified">
+            <p>
+              Social cognition is often centered on empathy—the capacity to feel or understand others’ emotions. But in
+              many goal-driven interactions—like negotiation, interviews, or sales—empathy offers limited utility. Even
+              if you pick up fragments of the other person’s internal state, that information is often partial,
+              ambiguous, or unreliable—and rarely enough to influence the outcome.
+            </p>
+            <p>
+              ToM assumes we can access others’ mental states, but in reality, these states are unobservable and
+              unstable. People often don’t know what they believe, change their minds without noticing, or deliberately
+              hide their motives. This makes social inference less about accurate understanding, and more about
+              inference based on memory and loosely related information.
+            </p>
+            <p>
+              To build a more realistic model of social cognition, we must shift from internal simulation to external
+              structure: not “what is she thinking?”, but “who adjusts to whom?”, “who can afford to act?”, and “who
+              holds leverage?”.
+            </p>
+          </div>
+        </div>
+      </div> -->
+
+
+
+      <!-- Abstract. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              Recent advances in large language models have challenged long-held assumptions about the nature of
+              intelligence, showing that behaviours once thought to require symbolic reasoning or abstract planning can
+              emerge from large-scale pattern matching.
+            </p>
+            <p>
+              We argue that this is not an artifact of artificial systems, but
+              a reflection of how human intelligence itself operates. We support this view with two converging lines of
+              evidence. First, cognitive biases—such as stereotyping and base-rate neglect—reflect systematic
+              misalignments in pattern recognition, rather than logical errors. Second, intuition, creativity, and
+              sudden insight often stem from rapid alignment with stored patterns, enabling flexible responses without
+              explicit reasoning.
+            </p>
+            <p>
+              We revisit core cognitive functions—language, causal reasoning, planning, and social
+              inference—and show that they can be unified under a single mechanism: memory-driven pattern matching. This
+              reframing suggests that many forms of intelligent behavior can be explained as pattern matching over
+              stored experience, rather than abstract computation.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!--/ Abstract. -->
+
+      <!-- Paper video. -->
+      <!-- <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">3 Source Evidence</h2>
+        <div class="publication-video">
+          <img src="./static/images/chimp_main.png" alt="Project teaser" style="width:100%; max-width:720px; border-radius: 8px;">
+        </div>
+      </div>
+    </div> -->
+      <!--/ Paper video. -->
+
+      <!-- Paper video. -->
+      <!-- <div class="columns is-centered has-text-centered" style="margin-bottom: 2rem;"></div> -->
+      <div class="columns is-centered has-text-centered" style="overflow: visible;">
+        <div class="column is-full" style="overflow: visible;">
+          <h2 class="title is-3" style="margin-bottom: 1.5rem;">Two Main Evidence</h2>
+          <div style="
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          overflow: visible;
+          margin-top: 2rem;
+          margin-bottom: 2rem;
+        ">
+            <img src="./static/images/main.png" alt="Core Cognitive Diagram" style="
+              width: auto;
+              max-width: 80%;
+              height: auto;
+              border-radius: 0;
+              display: block;
+            ">
+          </div>
+        </div>
+      </div>
+      <!-- </div>   -->
+      <!--/ Paper video. -->
+
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Why It Matters?</h2>
+          <div class="content has-text-justified">
+            <p>
+              Intelligence is one of the most used—and least understood—concepts in science and technology. It’s invoked
+              to sell products, justify theories, and predict the future. But what is it, exactly? The term is often
+              overloaded, vague, or circular. Many use it as a placeholder for whatever humans or machines seem to do
+              well. Others overhype it, assuming intelligence is a singular essence that will soon be replicated.
+            </p>
+            <p>
+              But real understanding begins with constraints. By focusing not on what intelligence can do, but where it
+              consistently fails, we shift from speculation to structure. Biases and breakdowns aren't noise—they are
+              the visible seams of an otherwise hidden system. This perspective reframes intelligence not as mystery or
+              magic, but as a pattern-matching engine with traceable limits.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Implications</h2>
+          <div class="content has-text-justified">
+            <p>
+              By grounding high-level social functions in observable cognitive behavior, this survey opens a path toward
+              modeling society from the bottom up—using mechanisms, not metaphors.
+            </p>
+            <p>
+              This approach dissolves the artificial boundaries between disciplines like psychology, anthropology,
+              political science, and economics. What were once treated as separate domains of “mind,” “culture,” or
+              “institutions” can now be understood as structured expressions of the same underlying cognitive functions.
+            </p>
+            <p>
+              Rather than studying society through detached abstractions, we can begin treating it as a compositional
+              system—one that emerges from shared behavioral capacities across species. This reframing lays the
+              groundwork for a unified science of social cognition, grounded not in speculation, but in mechanism.
+            </p>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Demo</h2>
+        <div class="publication-video">
+          <img src="./static/images/underconstruction.png" alt="Project teaser" style="width:100%; max-width:400px; border-radius: 8px;">
+        </div>
+      </div>
+    </div> -->
+
+    </div>
+
+
+
+
+  </section>
+
+
+
+
+
+
+
+  <!-- <section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@article{park2021nerfies,
+  author    = {Park, Keunhong and Sinha, Utkarsh and Barron, Jonathan T. and Bouaziz, Sofien and Goldman, Dan B and Seitz, Steven M. and Martin-Brualla, Ricardo},
+  title     = {Nerfies: Deformable Neural Radiance Fields},
+  journal   = {ICCV},
+  year      = {2021},
+}</code></pre>
+  </div>
+</section> -->
+
+  <!-- <section class="section has-text-centered">
+    <h2 class="title is-4">Open to Feedback, Corrections, and Collaboration</h2>
+    <p>
+      This survey aims to reframe primate cognition as a functional foundation for understanding human behavior. While
+      every effort has been made to include key findings, some behavioral details may require correction or refinement.
+    </p>
+    <p>
+      If you work in primatology, comparative cognition, or related fields, I’d love to hear your thoughts—especially if
+      you're interested in contributing, clarifying specific cases, or extending this work.
+      Reach out via <a href="mailto:egil158@gmail.com">egil158@gmail.com</a>.
+    </p>
+  </section> -->
+
+
+  <footer class="footer">
+    <div class="container">
+      <!-- <div class="content has-text-centered">
+      <a class="icon-link"
+         href="./static/videos/nerfies_paper.pdf">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+      <a class="icon-link" href="https://github.com/keunhong" class="external-link" disabled>
+        <i class="fab fa-github"></i>
+      </a>
+    </div> -->
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content has-text-centered" style="font-size: 0.9rem; line-height: 1.6; margin-top: 1rem;">
+            <p>
+              Adapted from the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies template</a>. Licensed
+              under
+              <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
